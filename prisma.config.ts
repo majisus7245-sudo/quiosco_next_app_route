@@ -7,6 +7,7 @@ import "dotenv/config"
 /**
  * Activar migraciones: npx prisma migrate dev
  * 
+ * npx prisma generate && next build (produccion)
  */
 
 export default defineConfig({
